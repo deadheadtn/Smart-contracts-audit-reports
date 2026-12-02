@@ -1,8 +1,32 @@
 # Smart Contract Audit Reports
 
+![Reports 298](https://img.shields.io/badge/Reports-298%20PDFs-blue.svg)
+![Focus DeFi Security](https://img.shields.io/badge/Focus-DeFi%20%26%20Smart%20Contract%20Security-crimson.svg)
+
 A curated archive of **298 public smart contract security audit reports** across DeFi protocols, tokens, bridges, and staking platforms.
 
+---
+
+## Quick Search
+
+```bash
+# Clone locally and search by protocol or security firm
+git clone https://github.com/deadheadtn/Smart-contracts-audit-reports.git
+cd Smart-contracts-audit-reports
+
+# Filter filenames (e.g. 0x, 1inch, CertiK, ConsenSys, Furucombo)
+ls reports/ | grep -i certik
+
+# Search inside PDFs (using pdfgrep or ripgrep-all)
+pdfgrep -n -i "reentrancy" reports/*.pdf
+```
+
+---
+
 ## Report Index
+
+<details open>
+<summary><strong>Browse all 298 indexed audit reports</strong></summary>
 
 | # | Report | Size |
 |---:|--------|-----:|
@@ -304,6 +328,8 @@ A curated archive of **298 public smart contract security audit reports** across
 | 296 | [CertiK Audit Report for IMX 3](reports/CertiK_Audit_Report_for_IMX_3.pdf) | 875 KB |
 | 297 | [CertiK Audit Report for LiquityVault](reports/CertiK_Audit_Report_for_LiquityVault.pdf) | 670 KB |
 | 298 | [CertiK Audit Report for MCB Crowdsale](reports/CertiK_Audit_Report_for_MCB_Crowdsale.pdf) | 224 KB |
+
+</details>
 
 ## Attribution
 
