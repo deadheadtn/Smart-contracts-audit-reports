@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.jpg" alt="Smart Contract Audit Reports" width="100%" />
+</p>
+
 # Smart Contract Audit Reports
 
 ![Reports 298](https://img.shields.io/badge/Reports-298%20PDFs-blue.svg)
